@@ -1,0 +1,4 @@
+{
+  "parent": "appliedenergistics2:item/part/storage_bus",
+  "textures": { "front": "extendedae:part/precise_storage_bus_base" }
+}

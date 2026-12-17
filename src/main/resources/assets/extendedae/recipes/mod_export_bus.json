@@ -1,0 +1,28 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    " C ",
+    "RBR",
+    " K "
+  ],
+  "key": {
+    "C": {
+      "item": "appliedenergistics2:material",
+      "data": 23
+    },
+    "R": {
+      "type": "forge:ore_dict",
+      "ore": "dustRedstone"
+    },
+    "B": {
+      "item": "appliedenergistics2:part",
+      "data": 260
+    },
+    "K": {
+      "item": "minecraft:book"
+    }
+  },
+  "result": {
+    "item": "extendedae:mod_export_bus"
+  }
+}

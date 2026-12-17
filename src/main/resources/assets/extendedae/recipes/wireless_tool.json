@@ -1,0 +1,29 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "appliedenergistics2:material",
+   "data": 41
+  },
+  {
+   "type": "forge:ore_dict",
+   "ore": "ingotIron"
+  },
+  {
+   "type": "forge:ore_dict",
+   "ore": "ingotIron"
+  },
+  {
+   "item": "appliedenergistics2:material",
+   "data": 23
+  },
+  {
+   "item": "appliedenergistics2:material",
+   "data": 47
+  }
+ ],
+ "result": {
+  "item": "extendedae:wireless_tool",
+  "count": 1
+ }
+}

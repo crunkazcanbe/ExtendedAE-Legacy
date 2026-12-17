@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "normal": {
+      "model": "extendedae:ex_charger"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "RER",
+    " C "
+  ],
+  "key": {
+    "R": {
+      "item": "minecraft:redstone_torch"
+    },
+    "E": {
+      "item": "appliedenergistics2:part",
+      "data": 280
+    },
+    "C": {
+      "item": "appliedenergistics2:material",
+      "data": 23
+    }
+  },
+  "result": {
+    "item": "extendedae:threshold_level_emitter"
+  }
+}

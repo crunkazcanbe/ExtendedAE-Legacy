@@ -1,0 +1,7 @@
+{
+ "variants": {
+  "normal": {
+   "model": "extendedae:mirror_pattern_interface"
+  }
+ }
+}

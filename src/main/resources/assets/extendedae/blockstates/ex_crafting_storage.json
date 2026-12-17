@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "formed=false,powered=false": { "model": "extendedae:crafting/storage_256k" },
+    "formed=false,powered=true":  { "model": "extendedae:crafting/storage_256k" },
+    "formed=true,powered=false":  { "model": "extendedae:crafting/storage_256k" },
+    "formed=true,powered=true":   { "model": "extendedae:crafting/storage_256k" }
+  }
+}

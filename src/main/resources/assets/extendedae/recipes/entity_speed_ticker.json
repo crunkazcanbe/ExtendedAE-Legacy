@@ -1,0 +1,29 @@
+{
+ "type": "forge:ore_shaped",
+ "pattern": [
+  "ICI",
+  "SPS",
+  "III"
+ ],
+ "key": {
+  "I": {
+   "type": "forge:ore_dict",
+   "ore": "ingotIron"
+  },
+  "C": {
+   "item": "minecraft:clock"
+  },
+  "S": {
+   "item": "appliedenergistics2:material",
+   "data": 30
+  },
+  "P": {
+   "item": "appliedenergistics2:material",
+   "data": 24
+  }
+ },
+ "result": {
+  "item": "extendedae:entity_speed_ticker",
+  "count": 1
+ }
+}

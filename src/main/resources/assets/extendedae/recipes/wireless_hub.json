@@ -1,0 +1,43 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "extendedae:wireless_connect"
+  },
+  {
+   "item": "appliedenergistics2:part",
+   "data": 56
+  },
+  {
+   "item": "appliedenergistics2:part",
+   "data": 56
+  },
+  {
+   "item": "appliedenergistics2:part",
+   "data": 56
+  },
+  {
+   "item": "appliedenergistics2:part",
+   "data": 56
+  },
+  {
+   "item": "appliedenergistics2:material",
+   "data": 24
+  },
+  {
+   "item": "appliedenergistics2:material",
+   "data": 24
+  },
+  {
+   "item": "appliedenergistics2:material",
+   "data": 24
+  },
+  {
+   "item": "appliedenergistics2:quantum_link"
+  }
+ ],
+ "result": {
+  "item": "extendedae:wireless_hub",
+  "count": 1
+ }
+}

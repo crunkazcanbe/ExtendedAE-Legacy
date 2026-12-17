@@ -1,0 +1,6 @@
+{
+ "parent": "block/cube_all",
+ "textures": {
+  "all": "extendedae:blocks/wireless/wireless_connect_magenta"
+ }
+}

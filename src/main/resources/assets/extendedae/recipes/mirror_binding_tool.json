@@ -1,0 +1,16 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "appliedenergistics2:network_tool"
+  },
+  {
+   "type": "forge:ore_dict",
+   "ore": "enderpearl"
+  }
+ ],
+ "result": {
+  "item": "extendedae:mirror_binding_tool",
+  "count": 1
+ }
+}

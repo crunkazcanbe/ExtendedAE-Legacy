@@ -1,0 +1,40 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:iron_block"
+  },
+  {
+   "item": "appliedenergistics2:part",
+   "data": 76
+  },
+  {
+   "item": "appliedenergistics2:part",
+   "data": 76
+  },
+  {
+   "item": "appliedenergistics2:material",
+   "data": 41
+  },
+  {
+   "item": "appliedenergistics2:material",
+   "data": 41
+  },
+  {
+   "item": "appliedenergistics2:material",
+   "data": 42
+  },
+  {
+   "item": "appliedenergistics2:material",
+   "data": 42
+  },
+  {
+   "item": "appliedenergistics2:material",
+   "data": 42
+  }
+ ],
+ "result": {
+  "item": "extendedae:wireless_connect",
+  "count": 2
+ }
+}

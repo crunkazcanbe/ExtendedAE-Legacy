@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "FDF",
+    "DGD",
+    "FDF"
+  ],
+  "key": {
+    "D": {
+      "item": "appliedenergistics2:dense_energy_cell"
+    },
+    "F": {
+      "type": "forge:ore_dict",
+      "ore": "crystalFluix"
+    },
+    "G": {
+      "item": "appliedenergistics2:quartz_glass"
+    }
+  },
+  "result": {
+    "item": "extendedae:ex_energy_cell"
+  }
+}

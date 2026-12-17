@@ -1,0 +1,18 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "appliedenergistics2:interface"
+  },
+  {
+   "item": "minecraft:book"
+  },
+  {
+   "item": "minecraft:comparator"
+  }
+ ],
+ "result": {
+  "item": "extendedae:tag_inventory_interface",
+  "count": 1
+ }
+}

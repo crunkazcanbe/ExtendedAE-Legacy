@@ -1,0 +1,6 @@
+{
+ "parent": "appliedenergistics2:item/part/annihilation_plane",
+ "textures": {
+  "plane": "extendedae:part/smart_annihilation_plane"
+ }
+}

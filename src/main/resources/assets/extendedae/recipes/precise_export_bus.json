@@ -1,0 +1,18 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "PBP"
+  ],
+  "key": {
+    "P": {
+      "item": "appliedenergistics2:material",
+      "data": 23
+    },
+    "B": {
+      "item": "extendedae:ex_export_bus"
+    }
+  },
+  "result": {
+    "item": "extendedae:precise_export_bus"
+  }
+}

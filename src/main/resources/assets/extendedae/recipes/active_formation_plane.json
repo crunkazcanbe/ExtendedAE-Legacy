@@ -1,0 +1,33 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "appliedenergistics2:part",
+   "data": 320
+  },
+  {
+   "item": "minecraft:piston"
+  },
+  {
+   "item": "minecraft:piston"
+  },
+  {
+   "item": "minecraft:piston"
+  },
+  {
+   "item": "appliedenergistics2:material",
+   "data": 43
+  },
+  {
+   "item": "appliedenergistics2:material",
+   "data": 43
+  },
+  {
+   "item": "extendedae:ex_export_bus"
+  }
+ ],
+ "result": {
+  "item": "extendedae:active_formation_plane",
+  "count": 1
+ }
+}

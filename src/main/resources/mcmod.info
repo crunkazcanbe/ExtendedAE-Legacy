@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "${modId}",
+    "name": "${modName}",
+    "description": "1.12.2 port of ExtendedAE (GlodBlock, LGPL-3.0) for AE2 Unofficial Extended Life: QoL extended contents for AE2. Also ports ExtendedAE-Plus features (GaLicn, code LGPL-3.0; its art is All Rights Reserved, so every ExtendedAE-Plus texture here is our own).",
+    "version": "${modVersion}",
+    "mcversion": "${mcVersion}",
+    "url": "https://github.com/GlodBlock/ExtendedAE",
+    "updateUrl": "",
+    "authorList": ["GlodBlock", "Sea_Kerman (textures)", "crunkazcanbe (1.12.2 port)"],
+    "credits": "ExtendedAE textures/models: Sea_Kerman (LGPL-3.0). ExtendedAE-Plus code: GaLicn (LGPL-3.0).",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

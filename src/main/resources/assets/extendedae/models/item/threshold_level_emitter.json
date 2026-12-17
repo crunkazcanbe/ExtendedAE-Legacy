@@ -1,0 +1,4 @@
+{
+  "parent": "appliedenergistics2:item/part/level_emitter",
+  "textures": { "emitter": "extendedae:part/threshold_emitter_item" }
+}

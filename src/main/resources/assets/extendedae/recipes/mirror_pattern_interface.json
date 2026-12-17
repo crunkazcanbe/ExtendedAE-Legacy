@@ -1,0 +1,19 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "appliedenergistics2:interface"
+  },
+  {
+   "item": "appliedenergistics2:quartz_glass"
+  },
+  {
+   "type": "forge:ore_dict",
+   "ore": "enderpearl"
+  }
+ ],
+ "result": {
+  "item": "extendedae:mirror_pattern_interface",
+  "count": 1
+ }
+}

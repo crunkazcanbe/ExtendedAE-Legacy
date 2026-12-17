@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "LCE"
+  ],
+  "key": {
+    "L": {
+      "item": "appliedenergistics2:part",
+      "data": 280
+    },
+    "C": {
+      "item": "appliedenergistics2:material",
+      "data": 22
+    },
+    "E": {
+      "item": "appliedenergistics2:part",
+      "data": 260
+    }
+  },
+  "result": {
+    "item": "extendedae:threshold_export_bus"
+  }
+}

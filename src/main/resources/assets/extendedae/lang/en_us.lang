@@ -1,0 +1,98 @@
+itemGroup.extendedae=Extended AE
+
+item.extendedae:infinity_cell.name=ME Infinity %s Cell
+
+cell.unknown=Unknown Infinity Cell
+
+item.extendedae:ex_import_bus.name=ME Accelerated Import Bus
+item.extendedae:ex_export_bus.name=ME Accelerated Export Bus
+
+tile.extendedae:ex_charger.name=Accelerated Charger
+tile.extendedae:ex_crafting_storage.name=256k ME Crafting Storage
+tile.extendedae:ex_crafting_storage_1m.name=1024k ME Crafting Storage
+tile.extendedae:ex_energy_cell.name=Extreme Energy Cell
+tile.extendedae:ex_inscriber.name=Accelerated Inscriber
+
+item.extendedae:mod_storage_bus.name=ME Mod Storage Bus
+item.extendedae:mod_export_bus.name=ME Mod Export Bus
+item.extendedae:tag_export_bus.name=ME Tag Export Bus
+item.extendedae:precise_export_bus.name=ME Precise Export Bus
+item.extendedae:precise_storage_bus.name=ME Precise Storage Bus
+item.extendedae:threshold_export_bus.name=ME Threshold Export Bus
+item.extendedae:threshold_level_emitter.name=ME Threshold Level Emitter
+
+gui.extendedae.mod_storage_bus=ME Mod Storage Bus
+gui.extendedae.mod_storage_bus.tooltip=Input mod name/id here
+gui.extendedae.mod_export_bus=ME Mod Export Bus
+gui.extendedae.mod_bus.hint=Space separates mods, Tab completes
+gui.extendedae.attached=Attached to an inventory
+gui.extendedae.unattached=Unattached
+gui.extendedae.tag_export_bus=ME Tag Export Bus
+gui.extendedae.tag_storage_bus.whitelist.tooltip=Input whitelist ore names here
+gui.extendedae.tag_storage_bus.blacklist.tooltip=Input blacklist ore names here
+gui.extendedae.tag_storage_bus.whitelist=Whitelist Filter
+gui.extendedae.tag_storage_bus.blacklist=Blacklist Filter
+gui.extendedae.tag_storage_bus.desc.01=& = AND   | = OR
+gui.extendedae.tag_storage_bus.desc.02=^ = XOR
+gui.extendedae.tag_storage_bus.desc.03=! = NOT  () priority  * wildcard
+gui.extendedae.threshold_level_emitter=ME Threshold Level Emitter
+gui.extendedae.threshold_level_emitter.upper=Upper Threshold
+gui.extendedae.threshold_level_emitter.lower=Lower Threshold
+gui.extendedae.threshold_level_emitter.invalid=Lower must not be above upper
+gui.extendedae.precise_export_bus=ME Precise Export Bus
+gui.extendedae.precise_storage_bus=ME Precise Storage Bus
+gui.extendedae.precise_storage_bus.hint=Scroll on a slot to set the amount
+gui.extendedae.threshold_export_bus=ME Threshold Export Bus
+gui.extendedae.threshold_export_bus.greater=Work when above threshold
+gui.extendedae.threshold_export_bus.lower=Work when below threshold
+
+item.extendedae:active_formation_plane.name=ME Active Formation Plane
+item.extendedae:smart_annihilation_plane.name=ME Smart Annihilation Plane
+tile.extendedae:wireless_connect.name=ME Wireless Connector
+tile.extendedae:wireless_hub.name=ME Wireless Hub
+item.extendedae:wireless_tool.name=ME Wireless Setup Kit
+item.extendedae:me_packing_tape.name=ME Packing Tape
+item.extendedae:package.name=Packaged Device
+item.extendedae:io_bus_upgrade.name=Import/Export Bus Upgrade
+tooltip.extendedae.io_bus_upgrade=Right-click an Import or Export Bus to make it Accelerated (keeps its settings)
+tooltip.extendedae.me_packing_tape=Sneak + right-click an ME device to pack it with all its contents
+tooltip.extendedae.package=Contains: %s
+tooltip.extendedae.wireless_tool.first=First end: %s, %s, %s
+tooltip.extendedae.wireless_tool.use=Click two Wireless Connectors/Hubs to link them. Sneak-use in the air to clear.
+chat.extendedae.wireless.first=First end set at %s, %s, %s - now click the other connector
+chat.extendedae.wireless.linked=Wireless Connectors linked
+chat.extendedae.wireless.fail=Can't link: ports full, same block or other dimension
+chat.extendedae.wireless.clear=Wireless Setup Kit cleared
+chat.extendedae.wireless.unlinked=Not linked - use an ME Wireless Setup Kit
+chat.extendedae.wireless.status=Linked to %s, %s, %s - %s AE/t - %s
+gui.extendedae.wireless.power=Power Usage: %s AE/t
+gui.extendedae.wireless.channels=Channel: %s/32
+gui.extendedae.wireless.port=Linked to %s, %s, %s
+gui.extendedae.wireless.disconnect=Disconnect
+
+item.extendedae:entity_speed_ticker.name=Entity Speed Ticker
+item.extendedae:entity_speed_card.x2.name=Entity Acceleration Card (x2)
+item.extendedae:entity_speed_card.x4.name=Entity Acceleration Card (x4)
+item.extendedae:entity_speed_card.x8.name=Entity Acceleration Card (x8)
+item.extendedae:entity_speed_card.x16.name=Entity Acceleration Card (x16)
+tooltip.extendedae.entity_speed_card=Multiplier x%s, max effective x%s
+gui.extendedae.ticker.speed=Speed: x%s
+gui.extendedae.ticker.power=Power: %s AE/t
+gui.extendedae.ticker.disabled=Acceleration is switched off
+gui.extendedae.ticker.no_power=Not enough network power
+gui.extendedae.ticker.need_card=Insert Entity Acceleration Cards
+gui.extendedae.ticker.on=Accel: ON
+gui.extendedae.ticker.off=Accel: OFF
+gui.extendedae.ticker.rs_on=Redstone: on
+gui.extendedae.ticker.rs_off=Redstone: any
+tile.extendedae:mirror_pattern_interface.name=Mirror Pattern Interface
+item.extendedae:mirror_binding_tool.name=Mirror Pattern Binder
+tooltip.extendedae.mirror_binder.master=Master: %s, %s, %s
+tooltip.extendedae.mirror_binder.use=Sneak-click an interface to record it, click a Mirror to bind (or unbind), sneak-use in air to clear
+chat.extendedae.mirror.select=Master interface recorded at %s, %s, %s
+chat.extendedae.mirror.bind=Mirror bound - it copies the master's patterns
+chat.extendedae.mirror.unbind=Mirror unbound
+chat.extendedae.mirror.clear=Binder cleared
+chat.extendedae.mirror.bound=Mirrors the interface at %s, %s, %s (%s patterns)
+chat.extendedae.mirror.unbound=Not bound - use a Mirror Pattern Binder
+tile.extendedae:tag_inventory_interface.name=Tag Inventory ME Interface

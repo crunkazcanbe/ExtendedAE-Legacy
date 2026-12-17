@@ -1,0 +1,22 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "appliedenergistics2:material",
+   "data": 28
+  },
+  {
+   "item": "appliedenergistics2:material",
+   "data": 30
+  },
+  {
+   "item": "appliedenergistics2:material",
+   "data": 30
+  }
+ ],
+ "result": {
+  "item": "extendedae:entity_speed_card",
+  "count": 1,
+  "data": 0
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "type": "forge:ore_shapeless",
+ "ingredients": [
+  {
+   "item": "appliedenergistics2:part",
+   "data": 300
+  },
+  {
+   "item": "minecraft:piston"
+  },
+  {
+   "item": "minecraft:piston"
+  },
+  {
+   "item": "minecraft:piston"
+  },
+  {
+   "item": "appliedenergistics2:material",
+   "data": 44
+  },
+  {
+   "item": "appliedenergistics2:material",
+   "data": 44
+  },
+  {
+   "item": "extendedae:ex_import_bus"
+  }
+ ],
+ "result": {
+  "item": "extendedae:smart_annihilation_plane",
+  "count": 1
+ }
+}

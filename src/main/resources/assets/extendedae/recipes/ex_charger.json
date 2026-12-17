@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "QGQ",
+    "GCG",
+    "QGQ"
+  ],
+  "key": {
+    "C": {
+      "item": "appliedenergistics2:charger"
+    },
+    "G": {
+      "item": "appliedenergistics2:quartz_glass"
+    },
+    "Q": {
+      "type": "forge:ore_dict",
+      "ore": "crystalFluix"
+    }
+  },
+  "result": {
+    "item": "extendedae:ex_charger"
+  }
+}

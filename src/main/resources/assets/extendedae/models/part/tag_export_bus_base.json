@@ -1,0 +1,6 @@
+{
+  "parent": "appliedenergistics2:part/export_bus_base",
+  "textures": {
+    "front": "extendedae:part/tag_export_bus"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "SFS",
+    "FGF",
+    "SFS"
+  ],
+  "key": {
+    "S": {
+      "item": "appliedenergistics2:crafting_storage_64k"
+    },
+    "F": {
+      "type": "forge:ore_dict",
+      "ore": "crystalFluix"
+    },
+    "G": {
+      "item": "appliedenergistics2:quartz_glass"
+    }
+  },
+  "result": {
+    "item": "extendedae:ex_crafting_storage"
+  }
+}

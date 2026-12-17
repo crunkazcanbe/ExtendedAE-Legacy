@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "FGF",
+    "GIG",
+    "FGF"
+  ],
+  "key": {
+    "I": {
+      "item": "appliedenergistics2:inscriber"
+    },
+    "G": {
+      "item": "appliedenergistics2:quartz_glass"
+    },
+    "F": {
+      "type": "forge:ore_dict",
+      "ore": "crystalFluix"
+    }
+  },
+  "result": {
+    "item": "extendedae:ex_inscriber"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "normal": { "model": "extendedae:ex_inscriber" }
+  }
+}
